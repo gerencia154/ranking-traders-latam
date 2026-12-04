@@ -12,7 +12,7 @@ Este repositorio publica una copia abierta de esos datos, actualizada cada día 
 ## Top 10 actual
 
 <!-- TOP:INICIO -->
-**Actualizado: 2026-12-03** · 28 cuentas públicas verificadas
+**Actualizado: 2026-12-04** · 28 cuentas públicas verificadas
 
 | # | Trader o estrategia | Bróker | Plataforma | TL-Score | Calificación | Reporte en vivo |
 |---|---|---|---|---|---|---|
@@ -21,11 +21,11 @@ Este repositorio publica una copia abierta de esos datos, actualizada cada día 
 | 3 | Aurea Capital | Vantage | MT5 | 82 | A | [ver reporte](https://trading-latam.com/auditor/report.php?slug=dea99ae7ec066cc164ea7587) |
 | 4 | Josep Pocalles | Otro | MT5 | 77 | B | [ver reporte](https://trading-latam.com/auditor/report.php?slug=9f6dbb756cb0ba1d83381723) |
 | 5 | Vibe Trader | VT Markets | MT4 | 76 | B | [ver reporte](https://trading-latam.com/auditor/report.php?slug=be04add94f2bf33cd69fef5c) |
-| 6 | MixMatch Cuenta de Gestion (BTCUSD-XAUUSD) | Ultima Markets | MT5 | 60 | C | [ver reporte](https://trading-latam.com/auditor/report.php?slug=f14260fbda2639134aca3f91) |
-| 7 | Vantageprincipal | Vantage | MT5 | 54 | C | [ver reporte](https://trading-latam.com/auditor/report.php?slug=e5e96aaeb7d112e7dba8604d) |
-| 8 | Jeremy Urday - Trader profesional | Vantage | MT5 | 47 | D | [ver reporte](https://trading-latam.com/auditor/report.php?slug=11be2cd42b037cba3cb885e8) |
-| 9 | SAM_MORA_v2 | Otro | MT5 | 34 | F | [ver reporte](https://trading-latam.com/auditor/report.php?slug=d6fc6d073ff81079d9258193) |
-| 10 | IA Bot Public | Vantage | MT5 | 33 | F | [ver reporte](https://trading-latam.com/auditor/report.php?slug=1409bd57e5e7de5ada95b018) |
+| 6 | MixMatch Cuenta de Gestion (BTCUSD-XAUUSD) | Ultima Markets | MT5 | 62 | C | [ver reporte](https://trading-latam.com/auditor/report.php?slug=f14260fbda2639134aca3f91) |
+| 7 | Stock Market Traders MX · PAMM | Vantage | MT5 | 61 | C | [ver reporte](https://trading-latam.com/auditor/report.php?slug=fe56b7e1d8d6706c833ab405) |
+| 8 | Vantageprincipal | Vantage | MT5 | 53 | C | [ver reporte](https://trading-latam.com/auditor/report.php?slug=e5e96aaeb7d112e7dba8604d) |
+| 9 | Jeremy Urday - Trader profesional | Vantage | MT5 | 47 | D | [ver reporte](https://trading-latam.com/auditor/report.php?slug=11be2cd42b037cba3cb885e8) |
+| 10 | SAM_MORA_v2 | Otro | MT5 | 34 | F | [ver reporte](https://trading-latam.com/auditor/report.php?slug=d6fc6d073ff81079d9258193) |
 <!-- TOP:FIN -->
 
 ## Copias públicas y widget
