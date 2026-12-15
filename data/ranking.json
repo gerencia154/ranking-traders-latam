@@ -1,7 +1,7 @@
 {
   "name": "Ranking público de traders verificados de Latinoamérica",
   "description": "Estado actual de cuentas reales públicas verificadas por Trading Latam y ordenadas por TL-Score.",
-  "date_modified": "2026-12-14",
+  "date_modified": "2026-12-15",
   "methodology_url": "https://trading-latam.com/metodologia-ranking-traders/",
   "data_license": "https://creativecommons.org/licenses/by/4.0/",
   "status": "ok",
@@ -10,6 +10,24 @@
   "strategies": [
     {
       "position": 1,
+      "strategy_alias": "MixMatch 2da Cuenta (BTCUSD-XAUUSD)",
+      "broker": "Vantage",
+      "platform": "MT5",
+      "tl_score": 80,
+      "tl_rating": "A",
+      "gain_pct": 189.37,
+      "monthly_pct": 138.71,
+      "drawdown_max": 39.07,
+      "profit_factor": 1.59,
+      "sharpe": 4.95,
+      "win_rate": 64.3,
+      "trades_count": 115,
+      "copyable": false,
+      "last_sync_at": "2026-12-15 05:55:34",
+      "report_url": "https://trading-latam.com/auditor/report.php?slug=adf60b2c56a6a3fd0d5dbb88"
+    },
+    {
+      "position": 2,
       "strategy_alias": "Aurea Capital",
       "broker": "Vantage",
       "platform": "MT5",
@@ -23,26 +41,8 @@
       "win_rate": 64.6,
       "trades_count": 192,
       "copyable": false,
-      "last_sync_at": "2026-12-14 03:23:15",
+      "last_sync_at": "2026-12-15 03:04:47",
       "report_url": "https://trading-latam.com/auditor/report.php?slug=dea99ae7ec066cc164ea7587"
-    },
-    {
-      "position": 2,
-      "strategy_alias": "MixMatch 2da Cuenta (BTCUSD-XAUUSD)",
-      "broker": "Vantage",
-      "platform": "MT5",
-      "tl_score": 79,
-      "tl_rating": "B",
-      "gain_pct": 176.21,
-      "monthly_pct": 137.09,
-      "drawdown_max": 39.07,
-      "profit_factor": 1.57,
-      "sharpe": 4.86,
-      "win_rate": 63.4,
-      "trades_count": 112,
-      "copyable": false,
-      "last_sync_at": "2026-12-14 03:02:39",
-      "report_url": "https://trading-latam.com/auditor/report.php?slug=adf60b2c56a6a3fd0d5dbb88"
     },
     {
       "position": 3,
@@ -77,44 +77,44 @@
       "win_rate": 84.9,
       "trades_count": 2289,
       "copyable": false,
-      "last_sync_at": "2026-12-14 03:29:18",
+      "last_sync_at": "2026-12-15 09:41:38",
       "report_url": "https://trading-latam.com/auditor/report.php?slug=be04add94f2bf33cd69fef5c"
     },
     {
       "position": 5,
-      "strategy_alias": "Vantageprincipal",
-      "broker": "Vantage",
-      "platform": "MT5",
-      "tl_score": 54,
-      "tl_rating": "C",
-      "gain_pct": 31.74,
-      "monthly_pct": 5.21,
-      "drawdown_max": 52.19,
-      "profit_factor": 1.13,
-      "sharpe": 1.02,
-      "win_rate": 29.5,
-      "trades_count": 139,
-      "copyable": false,
-      "last_sync_at": "2026-12-14 02:59:32",
-      "report_url": "https://trading-latam.com/auditor/report.php?slug=e5e96aaeb7d112e7dba8604d"
-    },
-    {
-      "position": 6,
       "strategy_alias": "MixMatch Cuenta de Gestion (BTCUSD-XAUUSD)",
       "broker": "Ultima Markets",
       "platform": "MT5",
+      "tl_score": 59,
+      "tl_rating": "C",
+      "gain_pct": 25.64,
+      "monthly_pct": 15.5,
+      "drawdown_max": 21.76,
+      "profit_factor": 1.43,
+      "sharpe": 3.59,
+      "win_rate": 63.4,
+      "trades_count": 112,
+      "copyable": false,
+      "last_sync_at": "2026-12-15 00:40:09",
+      "report_url": "https://trading-latam.com/auditor/report.php?slug=f14260fbda2639134aca3f91"
+    },
+    {
+      "position": 6,
+      "strategy_alias": "Vantageprincipal",
+      "broker": "Vantage",
+      "platform": "MT5",
       "tl_score": 53,
       "tl_rating": "C",
-      "gain_pct": 18.97,
-      "monthly_pct": 13.17,
-      "drawdown_max": 21.76,
-      "profit_factor": 1.37,
-      "sharpe": 3.22,
-      "win_rate": 62,
-      "trades_count": 108,
+      "gain_pct": 29.91,
+      "monthly_pct": 5.04,
+      "drawdown_max": 52.19,
+      "profit_factor": 1.12,
+      "sharpe": 0.99,
+      "win_rate": 29.3,
+      "trades_count": 140,
       "copyable": false,
-      "last_sync_at": "2026-12-14 03:11:15",
-      "report_url": "https://trading-latam.com/auditor/report.php?slug=f14260fbda2639134aca3f91"
+      "last_sync_at": "2026-12-15 00:55:17",
+      "report_url": "https://trading-latam.com/auditor/report.php?slug=e5e96aaeb7d112e7dba8604d"
     },
     {
       "position": 7,
@@ -149,7 +149,7 @@
       "win_rate": 57.2,
       "trades_count": 173,
       "copyable": true,
-      "last_sync_at": "2026-12-14 03:17:07",
+      "last_sync_at": "2026-12-15 02:47:21",
       "report_url": "https://trading-latam.com/auditor/report.php?slug=d6fc6d073ff81079d9258193"
     },
     {
@@ -185,7 +185,7 @@
       "win_rate": 39,
       "trades_count": 77,
       "copyable": false,
-      "last_sync_at": "2026-12-14 02:57:16",
+      "last_sync_at": "2026-12-15 00:43:37",
       "report_url": "https://trading-latam.com/auditor/report.php?slug=e6cd3606581d32dc77585d91"
     },
     {
@@ -193,17 +193,17 @@
       "strategy_alias": "Trader verificado",
       "broker": "Otro",
       "platform": "MT5",
-      "tl_score": 31,
+      "tl_score": 29,
       "tl_rating": "F",
-      "gain_pct": 4.28,
-      "monthly_pct": 1.22,
+      "gain_pct": 3.37,
+      "monthly_pct": 1,
       "drawdown_max": 32.02,
-      "profit_factor": 1.07,
-      "sharpe": 0.95,
-      "win_rate": 39.7,
-      "trades_count": 189,
+      "profit_factor": 1.05,
+      "sharpe": 0.75,
+      "win_rate": 39.6,
+      "trades_count": 197,
       "copyable": false,
-      "last_sync_at": "2026-12-12 18:58:23",
+      "last_sync_at": "2026-12-15 09:39:33",
       "report_url": "https://trading-latam.com/auditor/report.php?slug=7ed878496a5708e70fe4f4ba"
     },
     {
@@ -280,24 +280,6 @@
     },
     {
       "position": 16,
-      "strategy_alias": "Stock Market Traders MX · PAMM",
-      "broker": "Vantage",
-      "platform": "MT5",
-      "tl_score": 15,
-      "tl_rating": "F",
-      "gain_pct": -24.53,
-      "monthly_pct": -2.25,
-      "drawdown_max": 68.44,
-      "profit_factor": 0.91,
-      "sharpe": 0.27,
-      "win_rate": 56,
-      "trades_count": 327,
-      "copyable": true,
-      "last_sync_at": "2026-12-12 23:42:44",
-      "report_url": "https://trading-latam.com/auditor/report.php?slug=fe56b7e1d8d6706c833ab405"
-    },
-    {
-      "position": 17,
       "strategy_alias": "Algo Trading",
       "broker": "Vantage",
       "platform": "MT5",
@@ -315,6 +297,24 @@
       "report_url": "https://trading-latam.com/auditor/report.php?slug=173c7608a5bf8356350f8b2a"
     },
     {
+      "position": 17,
+      "strategy_alias": "Stock Market Traders MX · PAMM",
+      "broker": "Vantage",
+      "platform": "MT5",
+      "tl_score": 14,
+      "tl_rating": "F",
+      "gain_pct": -26.63,
+      "monthly_pct": -2.56,
+      "drawdown_max": 68.44,
+      "profit_factor": 0.91,
+      "sharpe": 0.22,
+      "win_rate": 53,
+      "trades_count": 366,
+      "copyable": true,
+      "last_sync_at": "2026-12-15 09:43:15",
+      "report_url": "https://trading-latam.com/auditor/report.php?slug=fe56b7e1d8d6706c833ab405"
+    },
+    {
       "position": 18,
       "strategy_alias": "SAM_MORA_SMQR",
       "broker": "Vantage",
@@ -329,7 +329,7 @@
       "win_rate": 54.4,
       "trades_count": 169,
       "copyable": true,
-      "last_sync_at": "2026-12-14 03:20:12",
+      "last_sync_at": "2026-12-15 08:29:15",
       "report_url": "https://trading-latam.com/auditor/report.php?slug=5f58c879f15dea069fd36bdd"
     },
     {
@@ -347,7 +347,7 @@
       "win_rate": 56.2,
       "trades_count": 176,
       "copyable": false,
-      "last_sync_at": "2026-12-14 03:06:38",
+      "last_sync_at": "2026-12-15 06:43:25",
       "report_url": "https://trading-latam.com/auditor/report.php?slug=c0f676e97613262a859a8803"
     },
     {
@@ -357,15 +357,15 @@
       "platform": "IBKR",
       "tl_score": 12,
       "tl_rating": "F",
-      "gain_pct": -25.35,
-      "monthly_pct": -4.25,
+      "gain_pct": -25.98,
+      "monthly_pct": -4.39,
       "drawdown_max": 41.15,
       "profit_factor": 0.52,
-      "sharpe": -1.22,
+      "sharpe": -1.25,
       "win_rate": 31.4,
       "trades_count": 51,
       "copyable": false,
-      "last_sync_at": "2026-12-14 03:16:53",
+      "last_sync_at": "2026-12-15 09:38:42",
       "report_url": "https://trading-latam.com/auditor/report.php?slug=d31e1d82ff6c5736b298a380"
     },
     {
@@ -383,7 +383,7 @@
       "win_rate": 50,
       "trades_count": 14,
       "copyable": false,
-      "last_sync_at": "2026-12-12 21:37:20",
+      "last_sync_at": "2026-12-15 09:13:24",
       "report_url": "https://trading-latam.com/auditor/report.php?slug=92725792003c8c4a5fc91bfa"
     },
     {
@@ -401,7 +401,7 @@
       "win_rate": 67.4,
       "trades_count": 89,
       "copyable": false,
-      "last_sync_at": "2026-12-14 03:13:06",
+      "last_sync_at": "2026-12-15 00:41:58",
       "report_url": "https://trading-latam.com/auditor/report.php?slug=8d4be7bf158dca948a6b70aa"
     },
     {
@@ -509,7 +509,7 @@
       "win_rate": 82.5,
       "trades_count": 7756,
       "copyable": false,
-      "last_sync_at": "2026-12-14 02:48:24",
+      "last_sync_at": "2026-12-15 09:38:25",
       "report_url": "https://trading-latam.com/auditor/report.php?slug=8734e547be05a5625558f989"
     }
   ]
