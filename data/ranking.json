@@ -1,7 +1,7 @@
 {
   "name": "Ranking público de traders verificados de Latinoamérica",
   "description": "Estado actual de cuentas reales públicas verificadas por Trading Latam y ordenadas por TL-Score.",
-  "date_modified": "2026-12-25",
+  "date_modified": "2026-12-26",
   "methodology_url": "https://trading-latam.com/metodologia-ranking-traders/",
   "data_license": "https://creativecommons.org/licenses/by/4.0/",
   "status": "ok",
@@ -23,7 +23,7 @@
       "win_rate": 63.4,
       "trades_count": 131,
       "copyable": false,
-      "last_sync_at": "2026-12-25 18:24:31",
+      "last_sync_at": "2026-12-26 17:27:34",
       "report_url": "https://trading-latam.com/auditor/report.php?slug=adf60b2c56a6a3fd0d5dbb88"
     },
     {
@@ -41,7 +41,7 @@
       "win_rate": 63.5,
       "trades_count": 200,
       "copyable": false,
-      "last_sync_at": "2026-12-25 18:20:06",
+      "last_sync_at": "2026-12-26 17:25:06",
       "report_url": "https://trading-latam.com/auditor/report.php?slug=dea99ae7ec066cc164ea7587"
     },
     {
@@ -77,7 +77,7 @@
       "win_rate": 84.9,
       "trades_count": 2289,
       "copyable": false,
-      "last_sync_at": "2026-12-25 18:27:53",
+      "last_sync_at": "2026-12-26 17:27:28",
       "report_url": "https://trading-latam.com/auditor/report.php?slug=be04add94f2bf33cd69fef5c"
     },
     {
@@ -95,7 +95,7 @@
       "win_rate": 29.2,
       "trades_count": 144,
       "copyable": false,
-      "last_sync_at": "2026-12-25 18:18:32",
+      "last_sync_at": "2026-12-26 16:51:26",
       "report_url": "https://trading-latam.com/auditor/report.php?slug=e5e96aaeb7d112e7dba8604d"
     },
     {
@@ -113,7 +113,7 @@
       "win_rate": 63.8,
       "trades_count": 149,
       "copyable": false,
-      "last_sync_at": "2026-12-25 18:03:35",
+      "last_sync_at": "2026-12-26 16:52:38",
       "report_url": "https://trading-latam.com/auditor/report.php?slug=f14260fbda2639134aca3f91"
     },
     {
@@ -149,7 +149,7 @@
       "win_rate": 41.5,
       "trades_count": 217,
       "copyable": false,
-      "last_sync_at": "2026-12-25 18:15:58",
+      "last_sync_at": "2026-12-26 17:13:40",
       "report_url": "https://trading-latam.com/auditor/report.php?slug=7ed878496a5708e70fe4f4ba"
     },
     {
@@ -167,7 +167,7 @@
       "win_rate": 57.2,
       "trades_count": 173,
       "copyable": true,
-      "last_sync_at": "2026-12-25 18:27:56",
+      "last_sync_at": "2026-12-26 17:23:52",
       "report_url": "https://trading-latam.com/auditor/report.php?slug=d6fc6d073ff81079d9258193"
     },
     {
@@ -203,7 +203,7 @@
       "win_rate": 39,
       "trades_count": 77,
       "copyable": false,
-      "last_sync_at": "2026-12-25 18:22:05",
+      "last_sync_at": "2026-12-26 17:14:40",
       "report_url": "https://trading-latam.com/auditor/report.php?slug=e6cd3606581d32dc77585d91"
     },
     {
@@ -311,7 +311,7 @@
       "win_rate": 54.4,
       "trades_count": 169,
       "copyable": true,
-      "last_sync_at": "2026-12-25 18:17:13",
+      "last_sync_at": "2026-12-26 17:10:29",
       "report_url": "https://trading-latam.com/auditor/report.php?slug=5f58c879f15dea069fd36bdd"
     },
     {
@@ -329,7 +329,7 @@
       "win_rate": 56.2,
       "trades_count": 176,
       "copyable": false,
-      "last_sync_at": "2026-12-25 18:08:27",
+      "last_sync_at": "2026-12-26 17:09:25",
       "report_url": "https://trading-latam.com/auditor/report.php?slug=c0f676e97613262a859a8803"
     },
     {
@@ -347,7 +347,7 @@
       "win_rate": 30.4,
       "trades_count": 56,
       "copyable": false,
-      "last_sync_at": "2026-12-25 18:17:04",
+      "last_sync_at": "2026-12-26 17:24:33",
       "report_url": "https://trading-latam.com/auditor/report.php?slug=d31e1d82ff6c5736b298a380"
     },
     {
@@ -365,7 +365,7 @@
       "win_rate": 50,
       "trades_count": 14,
       "copyable": false,
-      "last_sync_at": "2026-12-25 18:26:52",
+      "last_sync_at": "2026-12-26 17:12:04",
       "report_url": "https://trading-latam.com/auditor/report.php?slug=92725792003c8c4a5fc91bfa"
     },
     {
@@ -383,7 +383,7 @@
       "win_rate": 67.4,
       "trades_count": 89,
       "copyable": false,
-      "last_sync_at": "2026-12-25 18:07:21",
+      "last_sync_at": "2026-12-26 16:30:24",
       "report_url": "https://trading-latam.com/auditor/report.php?slug=8d4be7bf158dca948a6b70aa"
     },
     {
@@ -401,7 +401,7 @@
       "win_rate": 51.3,
       "trades_count": 423,
       "copyable": true,
-      "last_sync_at": "2026-12-25 18:27:21",
+      "last_sync_at": "2026-12-25 22:41:00",
       "report_url": "https://trading-latam.com/auditor/report.php?slug=fe56b7e1d8d6706c833ab405"
     },
     {
@@ -509,7 +509,7 @@
       "win_rate": 82.5,
       "trades_count": 7855,
       "copyable": false,
-      "last_sync_at": "2026-12-25 18:06:15",
+      "last_sync_at": "2026-12-26 17:17:05",
       "report_url": "https://trading-latam.com/auditor/report.php?slug=8734e547be05a5625558f989"
     }
   ]
