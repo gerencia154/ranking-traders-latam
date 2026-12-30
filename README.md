@@ -12,7 +12,7 @@ Este repositorio publica una copia abierta de esos datos, actualizada cada día 
 ## Top 10 actual
 
 <!-- TOP:INICIO -->
-**Actualizado: 2026-12-28** · 29 cuentas públicas verificadas
+**Actualizado: 2026-12-30** · 29 cuentas públicas verificadas
 
 | # | Trader o estrategia | Bróker | Plataforma | TL-Score | Calificación | Reporte en vivo |
 |---|---|---|---|---|---|---|
@@ -22,10 +22,10 @@ Este repositorio publica una copia abierta de esos datos, actualizada cada día 
 | 4 | Vibe Trader | VT Markets | MT4 | 76 | B | [ver reporte](https://trading-latam.com/auditor/report.php?slug=be04add94f2bf33cd69fef5c) |
 | 5 | Vantageprincipal | Vantage | MT5 | 55 | C | [ver reporte](https://trading-latam.com/auditor/report.php?slug=e5e96aaeb7d112e7dba8604d) |
 | 6 | Jeremy Urday - Trader profesional | Vantage | MT5 | 47 | D | [ver reporte](https://trading-latam.com/auditor/report.php?slug=11be2cd42b037cba3cb885e8) |
-| 7 | Trader verificado | Otro | MT5 | 38 | D | [ver reporte](https://trading-latam.com/auditor/report.php?slug=7ed878496a5708e70fe4f4ba) |
-| 8 | SAM_MORA_v2 | Otro | MT5 | 34 | F | [ver reporte](https://trading-latam.com/auditor/report.php?slug=d6fc6d073ff81079d9258193) |
-| 9 | IA Bot Public | Vantage | MT5 | 33 | F | [ver reporte](https://trading-latam.com/auditor/report.php?slug=1409bd57e5e7de5ada95b018) |
-| 10 | ADH-1 | LiteFinance | MT5 | 31 | F | [ver reporte](https://trading-latam.com/auditor/report.php?slug=e6cd3606581d32dc77585d91) |
+| 7 | SAM_MORA_v2 | Otro | MT5 | 34 | F | [ver reporte](https://trading-latam.com/auditor/report.php?slug=d6fc6d073ff81079d9258193) |
+| 8 | IA Bot Public | Vantage | MT5 | 33 | F | [ver reporte](https://trading-latam.com/auditor/report.php?slug=1409bd57e5e7de5ada95b018) |
+| 9 | ADH-1 | LiteFinance | MT5 | 31 | F | [ver reporte](https://trading-latam.com/auditor/report.php?slug=e6cd3606581d32dc77585d91) |
+| 10 | Umbral Finance | Pepperstone | MT5 | 28 | F | [ver reporte](https://trading-latam.com/auditor/report.php?slug=27b34755569ad4710ade15b2) |
 <!-- TOP:FIN -->
 
 ## Copias públicas y widget
