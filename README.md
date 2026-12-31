@@ -12,12 +12,12 @@ Este repositorio publica una copia abierta de esos datos, actualizada cada día 
 ## Top 10 actual
 
 <!-- TOP:INICIO -->
-**Actualizado: 2026-12-30** · 29 cuentas públicas verificadas
+**Actualizado: 2026-12-31** · 29 cuentas públicas verificadas
 
 | # | Trader o estrategia | Bróker | Plataforma | TL-Score | Calificación | Reporte en vivo |
 |---|---|---|---|---|---|---|
 | 1 | MixMatch 2da Cuenta (BTCUSD-XAUUSD) | Vantage | MT5 | 79 | B | [ver reporte](https://trading-latam.com/auditor/report.php?slug=adf60b2c56a6a3fd0d5dbb88) |
-| 2 | Aurea Capital | Vantage | MT5 | 79 | B | [ver reporte](https://trading-latam.com/auditor/report.php?slug=dea99ae7ec066cc164ea7587) |
+| 2 | Aurea Capital | Vantage | MT5 | 78 | B | [ver reporte](https://trading-latam.com/auditor/report.php?slug=dea99ae7ec066cc164ea7587) |
 | 3 | Josep Pocalles | Otro | MT5 | 77 | B | [ver reporte](https://trading-latam.com/auditor/report.php?slug=9f6dbb756cb0ba1d83381723) |
 | 4 | Vibe Trader | VT Markets | MT4 | 76 | B | [ver reporte](https://trading-latam.com/auditor/report.php?slug=be04add94f2bf33cd69fef5c) |
 | 5 | Vantageprincipal | Vantage | MT5 | 55 | C | [ver reporte](https://trading-latam.com/auditor/report.php?slug=e5e96aaeb7d112e7dba8604d) |

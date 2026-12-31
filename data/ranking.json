@@ -1,7 +1,7 @@
 {
   "name": "Ranking público de traders verificados de Latinoamérica",
   "description": "Estado actual de cuentas reales públicas verificadas por Trading Latam y ordenadas por TL-Score.",
-  "date_modified": "2026-12-30",
+  "date_modified": "2026-12-31",
   "methodology_url": "https://trading-latam.com/metodologia-ranking-traders/",
   "data_license": "https://creativecommons.org/licenses/by/4.0/",
   "status": "ok",
@@ -23,7 +23,7 @@
       "win_rate": 63.4,
       "trades_count": 131,
       "copyable": false,
-      "last_sync_at": "2026-12-30 19:11:21",
+      "last_sync_at": "2026-12-31 19:09:38",
       "report_url": "https://trading-latam.com/auditor/report.php?slug=adf60b2c56a6a3fd0d5dbb88"
     },
     {
@@ -31,17 +31,17 @@
       "strategy_alias": "Aurea Capital",
       "broker": "Vantage",
       "platform": "MT5",
-      "tl_score": 79,
+      "tl_score": 78,
       "tl_rating": "B",
-      "gain_pct": 53.1,
-      "monthly_pct": 4.94,
+      "gain_pct": 51.98,
+      "monthly_pct": 4.87,
       "drawdown_max": 6.24,
-      "profit_factor": 1.63,
-      "sharpe": 3.46,
-      "win_rate": 63.7,
-      "trades_count": 204,
+      "profit_factor": 1.61,
+      "sharpe": 3.38,
+      "win_rate": 63.4,
+      "trades_count": 205,
       "copyable": false,
-      "last_sync_at": "2026-12-30 19:07:17",
+      "last_sync_at": "2026-12-31 19:23:30",
       "report_url": "https://trading-latam.com/auditor/report.php?slug=dea99ae7ec066cc164ea7587"
     },
     {
@@ -77,7 +77,7 @@
       "win_rate": 84.9,
       "trades_count": 2289,
       "copyable": false,
-      "last_sync_at": "2026-12-30 19:09:45",
+      "last_sync_at": "2026-12-31 19:34:52",
       "report_url": "https://trading-latam.com/auditor/report.php?slug=be04add94f2bf33cd69fef5c"
     },
     {
@@ -95,7 +95,7 @@
       "win_rate": 29.2,
       "trades_count": 144,
       "copyable": false,
-      "last_sync_at": "2026-12-30 18:42:19",
+      "last_sync_at": "2026-12-31 19:08:26",
       "report_url": "https://trading-latam.com/auditor/report.php?slug=e5e96aaeb7d112e7dba8604d"
     },
     {
@@ -131,7 +131,7 @@
       "win_rate": 57.2,
       "trades_count": 173,
       "copyable": true,
-      "last_sync_at": "2026-12-30 18:39:46",
+      "last_sync_at": "2026-12-31 19:14:20",
       "report_url": "https://trading-latam.com/auditor/report.php?slug=d6fc6d073ff81079d9258193"
     },
     {
@@ -167,7 +167,7 @@
       "win_rate": 39,
       "trades_count": 77,
       "copyable": false,
-      "last_sync_at": "2026-12-30 18:50:34",
+      "last_sync_at": "2026-12-31 19:31:42",
       "report_url": "https://trading-latam.com/auditor/report.php?slug=e6cd3606581d32dc77585d91"
     },
     {
@@ -185,7 +185,7 @@
       "win_rate": 100,
       "trades_count": 2,
       "copyable": false,
-      "last_sync_at": "2026-12-30 18:26:44",
+      "last_sync_at": "2026-12-31 19:36:53",
       "report_url": "https://trading-latam.com/auditor/report.php?slug=27b34755569ad4710ade15b2"
     },
     {
@@ -203,7 +203,7 @@
       "win_rate": 40.3,
       "trades_count": 233,
       "copyable": false,
-      "last_sync_at": "2026-12-30 18:56:47",
+      "last_sync_at": "2026-12-31 19:11:38",
       "report_url": "https://trading-latam.com/auditor/report.php?slug=7ed878496a5708e70fe4f4ba"
     },
     {
@@ -285,15 +285,15 @@
       "platform": "MT5",
       "tl_score": 15,
       "tl_rating": "F",
-      "gain_pct": -4.55,
-      "monthly_pct": 4.97,
+      "gain_pct": -2.02,
+      "monthly_pct": 5.85,
       "drawdown_max": 34.21,
-      "profit_factor": 0.96,
-      "sharpe": 0.09,
-      "win_rate": 61.8,
-      "trades_count": 178,
+      "profit_factor": 0.98,
+      "sharpe": 0.32,
+      "win_rate": 62.4,
+      "trades_count": 181,
       "copyable": false,
-      "last_sync_at": "2026-12-30 18:59:02",
+      "last_sync_at": "2026-12-31 19:00:21",
       "report_url": "https://trading-latam.com/auditor/report.php?slug=f14260fbda2639134aca3f91"
     },
     {
@@ -329,7 +329,7 @@
       "win_rate": 54.4,
       "trades_count": 169,
       "copyable": true,
-      "last_sync_at": "2026-12-30 18:38:35",
+      "last_sync_at": "2026-12-31 19:34:17",
       "report_url": "https://trading-latam.com/auditor/report.php?slug=5f58c879f15dea069fd36bdd"
     },
     {
@@ -347,7 +347,7 @@
       "win_rate": 56.2,
       "trades_count": 176,
       "copyable": false,
-      "last_sync_at": "2026-12-30 18:41:07",
+      "last_sync_at": "2026-12-31 19:35:15",
       "report_url": "https://trading-latam.com/auditor/report.php?slug=c0f676e97613262a859a8803"
     },
     {
@@ -357,15 +357,15 @@
       "platform": "IBKR",
       "tl_score": 12,
       "tl_rating": "F",
-      "gain_pct": -26.32,
-      "monthly_pct": -4.46,
+      "gain_pct": -27.18,
+      "monthly_pct": -4.65,
       "drawdown_max": 41.15,
       "profit_factor": 0.53,
-      "sharpe": -1.2,
+      "sharpe": -1.25,
       "win_rate": 30.4,
       "trades_count": 56,
       "copyable": false,
-      "last_sync_at": "2026-12-30 18:55:21",
+      "last_sync_at": "2026-12-31 19:10:15",
       "report_url": "https://trading-latam.com/auditor/report.php?slug=d31e1d82ff6c5736b298a380"
     },
     {
@@ -401,7 +401,7 @@
       "win_rate": 50,
       "trades_count": 14,
       "copyable": false,
-      "last_sync_at": "2026-12-30 18:23:33",
+      "last_sync_at": "2026-12-31 19:27:36",
       "report_url": "https://trading-latam.com/auditor/report.php?slug=92725792003c8c4a5fc91bfa"
     },
     {
@@ -419,7 +419,7 @@
       "win_rate": 67.4,
       "trades_count": 89,
       "copyable": false,
-      "last_sync_at": "2026-12-30 17:26:45",
+      "last_sync_at": "2026-12-31 19:26:17",
       "report_url": "https://trading-latam.com/auditor/report.php?slug=8d4be7bf158dca948a6b70aa"
     },
     {
@@ -525,9 +525,9 @@
       "profit_factor": 0.8,
       "sharpe": -1.61,
       "win_rate": 82.6,
-      "trades_count": 7893,
+      "trades_count": 7902,
       "copyable": false,
-      "last_sync_at": "2026-12-30 18:53:21",
+      "last_sync_at": "2026-12-31 19:21:41",
       "report_url": "https://trading-latam.com/auditor/report.php?slug=8734e547be05a5625558f989"
     }
   ]
